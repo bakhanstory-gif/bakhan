@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://bakhanstory-gif.github.io/bakhan/sitemap-index.xml
